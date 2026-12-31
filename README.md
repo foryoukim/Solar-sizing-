@@ -2,7 +2,7 @@
 
 **[☀️ Open the web app](https://solar-sizing-tool.streamlit.app/)**
 
-[View the project brief (PDF)](https://www.google.com/search?q=docs/Fiche_projet_solaire.pdf)
+[View the project brief (PDF)](doc/Solar_sizing_project_sheet.pdf)
 
 ## Problem
 
@@ -32,6 +32,8 @@ The tool produces the same results as my hand calculation.
 ## Data source
 
 [NASA POWER](https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-8&latitude=12.65&format=JSON), monthly averages on a horizontal surface.
+
+## Aperçu of the application
 
 ## Run the app
 
