@@ -35,7 +35,7 @@ The tool produces the same results as my hand calculation.
 
 ## Aperçu of the application
 
-capture-application.jpg
+[appreciate)](capture-application.jpg)
 
 ## Run the app
 
